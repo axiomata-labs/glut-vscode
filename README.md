@@ -15,14 +15,25 @@ this extension tells it what you work on:
   model what you changed. Accepting writes nothing here: Glut writes the file once its gate allows it.
 - **What is open and what your language servers say**, for Glut's model to ask.
 
-The protocol is Glut's own, in Glut's repository: `docs/editor-protocol.md`.
+The protocol is Glut's own, in Glut's repository:
+[`docs/editor-protocol.md`](https://github.com/axiomata-labs/glut/blob/main/docs/editor-protocol.md).
 
 ## Requirements
 
 - VS Code 1.85 or later (or a fork of it: Cursor, Windsurf)
-- `glut` on the `PATH` (or set `glut.command`)
+- Glut 0.1.0 or later, `glut` on the `PATH` (or set `glut.command`): see [glut-ai.com](https://glut-ai.com) for how to
+  install it
 
 ## Install
+
+Search for **Glut** in the Extensions view. It is published by Axiomata Labs on the Visual Studio Marketplace (VS Code)
+and on Open VSX (VSCodium, Cursor, Windsurf). From the command line:
+
+```sh
+code --install-extension axiomata-labs.glut        # or: codium, cursor
+```
+
+From the source:
 
 ```sh
 npm install

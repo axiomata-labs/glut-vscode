@@ -3,8 +3,13 @@
   "displayName": "Glut",
   "description": "Glut beside VS Code: the file, the selection and your unsaved buffers go to Glut, its edits come back as VS Code diffs.",
   "version": "0.1.0",
-  "publisher": "namorx68",
+  "publisher": "axiomata-labs",
   "license": "MIT OR Apache-2.0",
+  "icon": "media/icon.png",
+  "homepage": "https://glut-ai.com",
+  "bugs": {
+    "url": "https://github.com/axiomata-labs/glut-vscode/issues"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/axiomata-labs/glut-vscode"
@@ -15,6 +20,13 @@
   "categories": [
     "AI",
     "Other"
+  ],
+  "keywords": [
+    "glut",
+    "agent",
+    "coding agent",
+    "terminal",
+    "ai"
   ],
   "main": "./out/extension.js",
   "activationEvents": [
